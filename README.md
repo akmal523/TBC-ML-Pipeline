@@ -17,8 +17,8 @@ The pipeline consists of three sequential stages:
 ---
 ```text
 TBC-ML-Pipeline/
-├── run_pipeline.py                # Main orchestrator; handles environmental auto-detection
-├── src/                           # Logic layer (The creative intellect of the project)
+├── run_pipeline.py                # Runs all three stages
+├── src/                           # Pipeline stages
 │   ├── generate_cards.py          # Stage 1: Randomized ABAQUS .inp generation
 │   ├── abaqus_ml_pipeline.py      # Stage 2: Simulation execution and ODB data parsing
 │   ├── train_model.py             # Stage 3: Random Forest training and evaluation
@@ -26,12 +26,12 @@ TBC-ML-Pipeline/
 │   └── tbc_plots.py               # Logic for generating analytical visualizations
 ├── data/                          # Fixed input parameters
 │   └── materials.json             # Reference physical properties for YSZ and CMSX-4
-├── results/                       # Artifact layer (Transient outputs of the logic)
+├── results/                       # Generated outputs
 │   ├── dataset.json               # Primary simulation database (512 samples)
 │   ├── ml_results.json            # Model metrics and feature importance weights
 │   └── ml_results_description.txt # Textual interpretation of simulation outcomes
 ├── requirements.txt               # Dependency manifest
-├── .gitignore                     # Rules to exclude machine-specific/binary bloat
+├── .gitignore                     # Ignored files
 └── README.md                      # Project documentation and usage instructions
 ```
 ---
